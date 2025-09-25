@@ -24,15 +24,6 @@ It detects available (free) and occupied parking slots in a video feed, counts t
 
 ---
 
-## 📂 Project Structure
-Project_Parking_Space_Counter_Recording/
-│-- Image_Video/
-│ └── video.mp4 # Input video file
-│-- carparkpos # Pickle file with saved slot positions
-│-- main.py # Main Python script
-│-- README.md # Project documentation
----
-
 ## ▶️ How to Run
 
 1. **Clone the repository**
